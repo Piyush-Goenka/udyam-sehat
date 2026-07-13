@@ -200,12 +200,12 @@ slides.push(content('Additional details / future development', `<div class="phas
   `<div class="phase"><div class="phh" style="background:${c}">${h}</div><div class="phb">${items.map((x) => `<div class="phi">${icon('check', c, 16)}<span>${x}</span></div>`).join('')}</div></div>`).join('')}</div>`))
 
 // 13 - Links
-slides.push(content('Links', `<div class="linkgrid">
-  <div class="linkcard">${icon('layers', '#0e7d74', 26)}<div class="lct">GitHub public repository</div><div class="lcl">________________________</div></div>
-  <div class="linkcard">${icon('chat', '#ef7b1f', 26)}<div class="lct">Demo video (3 minutes)</div><div class="lcl">________________________</div></div>
-  <div class="linkcard">${icon('rocket', '#2b7bd1', 26)}<div class="lct">Final product link (Vercel)</div><div class="lcl">________________________</div></div>
+slides.push(content('Links', `<div class="linkrows">
+  <div class="linkrow">${icon('layers', '#0e7d74', 26)}<div class="lr"><div class="lct">GitHub public repository</div><div class="lcl">github.com/Piyush-Goenka/udyam-sehat</div></div></div>
+  <div class="linkrow">${icon('rocket', '#2b7bd1', 26)}<div class="lr"><div class="lct">Live product (Vercel)</div><div class="lcl">udyam-sehat.vercel.app</div></div></div>
+  <div class="linkrow">${icon('chat', '#ef7b1f', 26)}<div class="lr"><div class="lct">Demo video (3 minutes)</div><div class="lcl">drive.google.com/drive/folders/1sKdMchH8XdDEOvuuATrRSIo4vvUZDzri</div></div></div>
 </div>
-<div class="n" style="margin-top:20px">Prototype runs fully client-side and offline: <b>npm install</b> then <b>npm run dev</b>, or open the deployed link. No API keys required.</div>`))
+<div class="n" style="margin-top:18px">Prototype runs fully client-side and offline: <b>npm install</b> then <b>npm run dev</b>, or open the deployed link. No API keys required.</div>`))
 
 // 14 - Closing (thank-you bg + vision overlay)
 slides.push(`<section class="slide thanks">
@@ -323,10 +323,11 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-
 .phi{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#33465a;line-height:1.35}
 .phi svg{flex:none;margin-top:1px}
 /* links */
-.linkgrid{display:flex;gap:18px;margin-top:8px}
-.linkcard{flex:1;background:#f6f9fb;border:1px solid #e4edf2;border-radius:14px;padding:22px 18px;text-align:center}
-.lct{font-weight:800;color:#0b3a5e;margin-top:12px;font-size:15px}
-.lcl{color:#8a97a6;margin-top:14px;font-size:14px;letter-spacing:1px}
+.linkrows{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.linkrow{display:flex;align-items:center;gap:16px;background:#f6f9fb;border:1px solid #e4edf2;border-radius:12px;padding:16px 22px}
+.linkrow .lr{flex:1}
+.linkrow .lct{font-weight:800;color:#0b3a5e;font-size:16px}
+.linkrow .lcl{color:#2b6fb0;margin-top:3px;font-size:15px;word-break:break-all}
 .callout{font-size:12.5px;color:#33465a;background:#eef7f4;border:1px solid #cfe6df;border-radius:10px;padding:12px 14px;line-height:1.5}
 /* thanks */
 .thanks .vision{position:absolute;left:56px;bottom:70px;max-width:640px;background:rgba(6,40,38,.62);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:18px 22px;color:#eafcf7;font-size:17px;line-height:1.5;font-weight:600}

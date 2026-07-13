@@ -6,6 +6,8 @@
 
 Built for **IDBI Innovate 2026** (IDBI Bank, on hack2skill) - Track 03: *Financial Health Score*. Theme: *Build. Integrate. Transform.*
 
+**Live demo:** [udyam-sehat.vercel.app](https://udyam-sehat.vercel.app) &nbsp;·&nbsp; **3-minute demo video:** [Google Drive](https://drive.google.com/drive/folders/1sKdMchH8XdDEOvuuATrRSIo4vvUZDzri?usp=sharing) &nbsp;·&nbsp; **Team:** ToWin (solo)
+
 ---
 
 ## The Problem

@@ -74,7 +74,7 @@ slides.push(`<section class="slide cover">
     <div class="ctag">An AI Financial Health Card for Bharat's credit-invisible MSMEs</div>
     <div class="ctrack">Track 03 &nbsp;:&nbsp; Financial Health Score &nbsp;&bull;&nbsp; MSME Financial Health Card</div>
     <div class="cstats">${tile('₹30L Cr', 'MSME credit gap', '#ef7b1f')}${tile('~14%', 'MSMEs with formal credit', '#0e7d74')}${tile('6 signals', 'fused into 1 score', '#2b7bd1')}</div>
-    <div class="cfields">Team name: ____________________ &nbsp;&nbsp; Team leader: ____________________ &nbsp;&nbsp; Members: ________________________</div>
+    <div class="cfields"><b>Team:</b> ToWin &nbsp;&middot;&nbsp; single-member team</div>
   </div></section>`)
 
 // 2 - Brief
@@ -238,7 +238,7 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-
 .b b,.mct b,.sidenote b,.callout b,.n b{color:#0b3a5e}
 .n{font-size:12px;color:#5c6b7a;font-style:italic;margin-top:12px;line-height:1.45}
 /* cover */
-.cover .cwrap{position:absolute;left:56px;right:56px;top:410px}
+.cover .cwrap{position:absolute;left:56px;right:56px;top:448px}
 .cname{font-size:58px;font-weight:900;color:#0b6f66;letter-spacing:.5px;line-height:1}
 .ctag{font-size:20px;color:#2a4152;font-weight:600;margin-top:10px}
 .ctrack{font-size:14px;color:#ef7b1f;font-weight:700;margin-top:12px}
